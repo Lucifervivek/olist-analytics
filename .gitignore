@@ -1,0 +1,4 @@
+.venv/
+data/
+__pycache__/
+top_products.txt
